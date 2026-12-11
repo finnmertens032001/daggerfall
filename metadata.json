@@ -1,0 +1,6 @@
+{
+  "name": "Highvale Chronicles",
+  "description": "A Daggerfall-inspired first-person retro 3D RPG built in a single self-contained HTML file with procedural pixel art, Web Audio synthesis, monsters, loot, shops, and leveling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
